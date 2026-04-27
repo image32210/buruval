@@ -1,0 +1,242 @@
+﻿
+:root{
+  --bg:#0b1220; --card:#121a2c; --muted:#a0b2d4; --text:#e9eefc;
+  --brand:#3aa3ff; --brand-2:#4fe3c1; --line:rgba(255,255,255,.08);
+  --radius:18px; --shadow:0 10px 30px rgba(0,0,0,.35); --max:1100px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;scroll-behavior:smooth;}
+body{
+  font-family: system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,"Noto Sans","Helvetica Neue",Arial,sans-serif;
+  color:var(--text);
+  background:
+    radial-gradient(1200px 600px at 80% -10%, rgba(58,163,255,.25), transparent 60%),
+    radial-gradient(900px 500px at -10% 30%, rgba(79,227,193,.18), transparent 60%),
+    var(--bg);
+  line-height:1.6; letter-spacing:.2px;
+}
+a{color:var(--text); text-decoration:none}
+img{max-width:100%; display:block}
+.container{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px}
+.grid{display:grid;gap:20px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media (max-width:920px){.grid-3{grid-template-columns:1fr 1fr}.grid-2{grid-template-columns:1fr}}
+@media (max-width:640px){.grid-3{grid-template-columns:1fr}}
+header{position:sticky; top:0; z-index:50; backdrop-filter:saturate(140%) blur(10px);
+  background:linear-gradient(180deg, rgba(11,18,32,.85), rgba(11,18,32,.6));
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{display:flex;gap:12px; align-items:center}
+.logo{width:36px;height:36px;border-radius:10px;background:
+  radial-gradient(18px 18px at 30% 30%, var(--brand), transparent 60%),
+  radial-gradient(18px 18px at 70% 70%, var(--brand-2), transparent 60%),
+  #0d2541; box-shadow: inset 0 0 30px rgba(58,163,255,.25), 0 6px 20px rgba(0,0,0,.4)}
+.brand h1{font-size:18px; margin:0}
+.menu{display:flex;gap:18px; align-items:center}
+.menu a{padding:8px 12px;border-radius:10px;border:1px solid transparent}
+.menu a:hover{border-color:var(--line); background:rgba(255,255,255,.03)}
+.cta{background:linear-gradient(180deg,var(--brand),#2c74f6); color:#fff; padding:10px 16px; border-radius:12px; font-weight:600; box-shadow:var(--shadow)}
+.burger{display:none;font-size:28px;background:none;border:none;color:var(--text);cursor:pointer}
+.menu-mobile{display:none;flex-direction:column;gap:10px;padding:10px 20px;background:var(--bg)}
+.menu-mobile a{padding:8px 12px;border-radius:10px;border:1px solid transparent}
+.menu-mobile a:hover{background:rgba(255,255,255,.03)}
+.hero{position:relative; padding:64px 0 28px; overflow:hidden}
+.hero .wrap{display:grid; grid-template-columns: 1.1fr .9fr; gap:28px; align-items:center}
+@media (max-width:920px){.hero .wrap{grid-template-columns:1fr}}
+.title{font-size:44px; line-height:1.18; margin:4px 0 14px}
+.subtitle{color:var(--muted); font-size:18px; margin:0 0 28px}
+.stamp{display:inline-flex; gap:8px; align-items:center; font-weight:700; color:#0b1220; background:linear-gradient(180deg,var(--brand-2),var(--brand)); padding:6px 10px; border-radius:999px}
+.hero-visual{position:relative; min-height:320px; border-radius:var(--radius); border:1px solid var(--line); overflow:hidden; background:linear-gradient(180deg,#0d1b31,#0a1324)}
+.hero-image{width:100%;height:100%;object-fit:cover;border-radius:inherit}
+
+section{padding:36px 0}
+.section-title{font-size:28px; margin:0 0 6px}
+.section-note{margin:0 0 22px; color:var(--muted)}
+.card{background:linear-gradient(180deg, rgba(255,255,255,.05), rgba(255,255,255,.02)); border:1px solid var(--line); border-radius:var(--radius); padding:18px; transition: all 0.3s ease;}
+.card:hover{transform:translateY(-4px); box-shadow:0 14px 28px rgba(0,0,0,.3);}
+.icon{width:40px;height:40px;border-radius:12px; background:linear-gradient(180deg,var(--brand),#2c74f6)}
+.step{display:flex; gap:14px}
+.step .num{width:36px;height:36px;border-radius:10px; background:rgba(79,227,193,.2); border:1px solid var(--line); display:flex; align-items:center; justify-content:center; font-weight:700}
+.price{display:flex; flex-direction:column; gap:12px}
+.price .h{display:flex; align-items:center; justify-content:space-between}
+.price .tag{font-size:12px; color:var(--muted)}
+.pill{display:inline-flex; gap:8px; align-items:center; padding:6px 10px; border:1px solid var(--line); border-radius:999px}
+details{background:linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.015)); border:1px solid var(--line); border-radius:14px; padding:14px 16px}
+details+details{margin-top:10px}
+summary{cursor:pointer; font-weight:600}
+footer{padding:30px 0 60px; border-top:1px solid var(--line); color:var(--muted)}
+.footer-grid{display:grid; gap:20px; grid-template-columns: 1.2fr .8fr .8fr}
+@media (max-width:920px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:640px){.footer-grid{grid-template-columns:1fr}}
+.small{font-size:13px;color:var(--muted)}
+.mt-8{margin-top:8px}.mt-12{margin-top:12px}.mt-16{margin-top:16px}.mt-20{margin-top:20px}.mt-28{margin-top:28px}
+.btn{display:inline-flex; gap:10px; align-items:center; padding:12px 18px; border-radius:12px; border:1px solid var(--line); background:rgba(255,255,255,.04); cursor:pointer;}
+.btn.primary{background:linear-gradient(180deg,var(--brand),#2c74f6); color:#fff; border-color:transparent}
+.btn.ghost:hover{background:rgba(255,255,255,.06)}
+.row{display:flex; gap:12px; flex-wrap:wrap}
+.muted{color:var(--muted)}
+#projects img{border-radius:14px; width:100%; object-fit:cover; transition: transform 0.3s ease;}
+#projects img:hover{transform:scale(1.05);}
+@media(max-width:640px){.burger{display:block}.menu{display:none}}
+input,textarea,select{width:100%;margin:6px 0 12px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.03);color:var(--text)}
+
+/* 📞 ПРЕМИУМ ЛИПКИЙ БАР */
+.sticky-call {
+  position: fixed;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: 16px;
+  display: flex;
+  gap: 10px;
+  z-index: 9999;
+}
+
+/* кнопки */
+.sticky-call a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  padding: 12px 18px;
+  border-radius: 999px;
+
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--line);
+
+  box-shadow: 0 10px 25px rgba(0,0,0,.35);
+  transition: 0.2s ease;
+}
+
+/* эффект наведения */
+.sticky-call a:hover {
+  transform: translateY(-2px);
+}
+
+/* звонок */
+.sticky-call a:first-child {
+  background: rgba(58,163,255,.15);
+  color: var(--text);
+}
+
+/* почта */
+.sticky-call a:last-child {
+  background: rgba(255,152,0,.15);
+  color: var(--text);
+}
+
+/* мобильная адаптация */
+@media (max-width: 640px) {
+  .sticky-call {
+    left: 0;
+    right: 0;
+    transform: none;
+    bottom: 0;
+    gap: 0;
+  }
+
+  .sticky-call a {
+    flex: 1;
+    border-radius: 0;
+    padding: 14px;
+  }
+}
+
+select {
+  color: #e9eefc;
+  background: rgba(255,255,255,.03);
+  border: 1px solid rgba(255,255,255,.08);
+}
+
+option {
+  color: #000;      /* в выпадающем списке лучше тёмный текст */
+  background: #fff;
+}
+
+#reviews .card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  border-radius: 14px;
+}
+
+#reviews .card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 14px;
+  display: block;
+}
+
+#submitBtn {
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+#submitBtn.success {
+  background: #22c55e !important;
+  transform: scale(1.03);
+}
+
+.toast {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 1000;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: #22c55e;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.menu-mobile {
+  display: none;
+  flex-direction: column;
+  position: absolute;
+  top: 70px;
+  right: 20px;
+  background: white;
+  padding: 10px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  z-index: 999;
+}
+
+.menu-mobile.active {
+  display: flex;
+}
+
+.burger {
+  cursor: pointer;
+}
+
+.menu-mobile a {
+  color: #111;        /* тёмный текст */
+  text-decoration: none;
+  padding: 10px 5px;
+  display: block;
+  font-weight: 500;
+}
+
+.call-btn {
+  background: #22c55e;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
